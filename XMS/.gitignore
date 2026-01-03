@@ -1,0 +1,92 @@
+# Local Claude Code settings (personal configuration)
+.claude/settings.local.json
+.claude/CLAUDE.local.md
+
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+
+# Node modules and dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Docker
+.docker/local/
+
+# Coverage
+coverage/
+.nyc_output/
+htmlcov/
+.coverage
+
+# Build outputs
+dist/
+build/
+*.min.js
+*.min.css
+
+# OS files
+.DS_Store
+Thumbs.db
+*.bak
+
+# Plugin-specific (Moodle)
+plugins/moodle/*/vendor/
+plugins/moodle/*/.phpunit.result.cache
+
+# Plugin-specific (Canvas)
+plugins/canvas/*/dist/
+plugins/canvas/*/.rollup.cache/
+
+# Plugin-specific (WordPress)
+plugins/wordpress/*/vendor/
+
+# Plugin-specific (Drupal)
+plugins/drupal/*/vendor/
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+
+# Database dumps
+*.sql
+*.sql.gz
+
+# Backup files
+*.backup
+backup/
+
+# Docker volumes data (if using local volumes)
+docker/volumes/
+
+# Test results
+test-results/
+junit.xml
+
+# Generated documentation
+docs/generated/
